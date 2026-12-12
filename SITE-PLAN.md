@@ -1,4 +1,6 @@
-# anthonylangham.com: rebuild plan
+# langham.io: rebuild plan
+
+**Decision:** the new site lives in a new `langham.io` repo. **langham.io** is the main domain, and anthonylangham.com permanently redirects (301) to it. The old `personal` repo stays live until the domain switches over, then it is archived.
 
 ## 1. Where things stand
 
@@ -107,12 +109,11 @@ Style rules: UK English throughout, one line per role, outcomes with numbers, no
 | 3 | PDF | Build-time one-page CV generated from data, linked from the homepage | ½ day |
 | 4 | Chat | `/api/chat` route, system prompt from data, rate limit, chat UI as a page and/or slide-over | ½–1 day |
 | 5 | Case studies (optional) | 2 short MDX pages (Suvera, Babylon) | ½ day |
-| 6 | Launch | Vercel preview, review, then switch the domain to the new project, 301s for `/blog/*`, Lighthouse check | 1 h |
+| 6 | Launch | Vercel preview and review. Point langham.io at the new project, changing **only** the apex and `www` records and leaving the MX, SPF and DKIM email records alone. Redirect anthonylangham.com and `www` to langham.io (301), and `/blog/*` to `/`. Update LinkedIn, GitHub and the PDF links. Lighthouse check. Then archive `personal` and `personalsite25`. | 1–2 h |
 
 ## 7. What I need from you
 1. Your **current role** since May 2024 (Continuo Health? Care Engineering?) and its title.
 2. Exact **registrations and fellowships** to list.
 3. Socials to show: LinkedIn, GitHub, email, and X (@anthonylangham)? Should care.engineering go in Projects or Socials?
 4. Whether you want any **press, talks or podcasts** listed.
-5. Your preference for the new site's **repo**: a fresh `anthonylangham.com` repo (recommended), or rebuilding inside `personal`.
-6. Whether you have a chat-model **API key** for the chat (Anthropic or OpenAI).
+5. Whether you have a chat-model **API key** for the chat (Anthropic or OpenAI).
